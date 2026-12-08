@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{87FCDAE0-BE96-4453-A41F-89A3B9BBB4D1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{39508147-1519-488E-B9EE-BACD45045DB2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionApp.Domain", "Core\OnionApp.Domain\OnionApp.Domain.csproj", "{D69CF218-D7C3-4528-85E4-4ED0521E1E5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionApp.Application", "Core\OnionApp.Application\OnionApp.Application.csproj", "{8D58C8DA-8ED8-48AC-9448-6C1C73419966}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionApp.Persistence", "Infrastructure\OnionApp.Persistence\OnionApp.Persistence.csproj", "{FBE8F3AE-1B22-4E47-B3B2-399404871720}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionApp.Infrastructure", "Infrastructure\OnionApp.Infrastructure\OnionApp.Infrastructure.csproj", "{DEB3B5D9-3995-417A-8A5C-3302582D65B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionApp.API", "Presentation\OnionApp.API\OnionApp.API.csproj", "{8F655E59-B61B-4DD2-B20A-58D1216AAED4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D69CF218-D7C3-4528-85E4-4ED0521E1E5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D69CF218-D7C3-4528-85E4-4ED0521E1E5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D69CF218-D7C3-4528-85E4-4ED0521E1E5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D69CF218-D7C3-4528-85E4-4ED0521E1E5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D58C8DA-8ED8-48AC-9448-6C1C73419966}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D58C8DA-8ED8-48AC-9448-6C1C73419966}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D58C8DA-8ED8-48AC-9448-6C1C73419966}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D58C8DA-8ED8-48AC-9448-6C1C73419966}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBE8F3AE-1B22-4E47-B3B2-399404871720}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBE8F3AE-1B22-4E47-B3B2-399404871720}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBE8F3AE-1B22-4E47-B3B2-399404871720}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBE8F3AE-1B22-4E47-B3B2-399404871720}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEB3B5D9-3995-417A-8A5C-3302582D65B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEB3B5D9-3995-417A-8A5C-3302582D65B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEB3B5D9-3995-417A-8A5C-3302582D65B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEB3B5D9-3995-417A-8A5C-3302582D65B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F655E59-B61B-4DD2-B20A-58D1216AAED4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F655E59-B61B-4DD2-B20A-58D1216AAED4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F655E59-B61B-4DD2-B20A-58D1216AAED4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F655E59-B61B-4DD2-B20A-58D1216AAED4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D69CF218-D7C3-4528-85E4-4ED0521E1E5F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8D58C8DA-8ED8-48AC-9448-6C1C73419966} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{FBE8F3AE-1B22-4E47-B3B2-399404871720} = {87FCDAE0-BE96-4453-A41F-89A3B9BBB4D1}
+		{DEB3B5D9-3995-417A-8A5C-3302582D65B8} = {87FCDAE0-BE96-4453-A41F-89A3B9BBB4D1}
+		{8F655E59-B61B-4DD2-B20A-58D1216AAED4} = {39508147-1519-488E-B9EE-BACD45045DB2}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5B8F681-645E-42CF-BD1C-84CFC4FFD2B7}
+	EndGlobalSection
+EndGlobal
