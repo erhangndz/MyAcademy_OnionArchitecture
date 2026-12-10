@@ -2,6 +2,7 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using OnionApp.Persistence.Context;
+using OnionApp.Persistence.Interceptors;
 
 namespace OnionApp.Persistence.Extensions
 {
@@ -14,6 +15,8 @@ namespace OnionApp.Persistence.Extensions
             services.AddDbContext<AppDbContext>(options =>
             {
                 options.UseSqlServer(configuration.GetConnectionString("DefaultConnection"));
+
+                options.AddInterceptors(new AuditDbContextInterceptor());
             });
 
 

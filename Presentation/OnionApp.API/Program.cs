@@ -1,8 +1,10 @@
+using OnionApp.Application.Extensions;
 using OnionApp.Persistence.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.AddApplication();
 builder.Services.AddPersistence(builder.Configuration); 
 
 builder.Services.AddControllers();
