@@ -6,7 +6,7 @@ namespace OnionApp.Application.Base
     {
         public T? Data { get; set; }
 
-        public bool IsSuccessful => !Errors.Any() || Errors == null;
+        public bool IsSuccessful => Errors == null || !Errors.Any() ;
 
         public bool IsFailure => !IsSuccessful;
 

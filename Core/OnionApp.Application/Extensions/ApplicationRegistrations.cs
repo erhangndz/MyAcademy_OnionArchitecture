@@ -1,6 +1,7 @@
 ﻿using FluentValidation;
 using FluentValidation.AspNetCore;
 using Microsoft.Extensions.DependencyInjection;
+using OnionApp.Application.Features.Categories.Handlers;
 
 namespace OnionApp.Application.Extensions
 {
@@ -13,6 +14,8 @@ namespace OnionApp.Application.Extensions
 
             services.AddFluentValidationAutoValidation()
                     .AddValidatorsFromAssemblyContaining<ApplicationAssembly>();
+
+            services.AddScoped<GetAllCategoriesQueryHandler>();
         }
 
 
