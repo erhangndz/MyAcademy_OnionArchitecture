@@ -16,6 +16,7 @@ namespace OnionApp.Application.Extensions
                     .AddValidatorsFromAssemblyContaining<ApplicationAssembly>();
 
             services.AddScoped<GetAllCategoriesQueryHandler>();
+            services.AddScoped<CreateCategoryCommandHandler>();
         }
 
 
