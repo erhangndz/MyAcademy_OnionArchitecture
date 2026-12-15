@@ -11,6 +11,14 @@ namespace OnionApp.Application.Features.Categories.Mappings
         {
             CreateMap<Category,GetAllCategoriesQueryResult>();
             CreateMap<CreateCategoryCommand,Category>();
+            CreateMap<Category, GetCategoryByIdQueryResult>()
+                        .ForMember(dest => dest.CategoryName, opt => opt.MapFrom(src => src.Name));
+
+            CreateMap<UpdateCategoryCommand, Category>();
+
+
+            //CreateMap<Category, GetCategoryByIdQueryResult>()
+            //    .ForMember(dest => dest.FullName, opt => opt.MapFrom(src => string.Join(" ", src.FirstName, src.LastName)));
         }
     }
 }

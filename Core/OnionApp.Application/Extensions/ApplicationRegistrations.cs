@@ -17,6 +17,9 @@ namespace OnionApp.Application.Extensions
 
             services.AddScoped<GetAllCategoriesQueryHandler>();
             services.AddScoped<CreateCategoryCommandHandler>();
+            services.AddScoped<GetCategoryByIdQueryHandler>();
+            services.AddScoped<UpdateCategoryCommandHandler>();
+            services.AddScoped<RemoveCategoryCommandHandler>();
         }
 
 
