@@ -15,6 +15,13 @@ namespace OnionApp.Application.Extensions
             services.AddFluentValidationAutoValidation()
                     .AddValidatorsFromAssemblyContaining<ApplicationAssembly>();
 
+            services.AddMediatR(config =>
+            {
+                config.RegisterServicesFromAssemblyContaining<ApplicationAssembly>();
+
+            });
+
+
             services.AddScoped<GetAllCategoriesQueryHandler>();
             services.AddScoped<CreateCategoryCommandHandler>();
             services.AddScoped<GetCategoryByIdQueryHandler>();
