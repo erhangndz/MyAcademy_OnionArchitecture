@@ -12,6 +12,7 @@ namespace OnionApp.Application.Features.Products.Mappings
             CreateMap<Product, GetAllProductsQueryResult>();
             CreateMap<CreateProductCommand, Product>();
             CreateMap<Product, GetProductByIdQueryResult>();
+            CreateMap<UpdateProductCommand, Product>();
         }
     }
 }
